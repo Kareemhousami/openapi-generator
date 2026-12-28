@@ -1,0 +1,2 @@
+CONFIGS="bin/configs/python-fastapi.yaml"
+TESTS="PythonFast*"
