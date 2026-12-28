@@ -1,0 +1,2 @@
+CONFIGS="bin/configs/go-echo-api.yaml bin/configs/go-echo-external-refs-test.yaml bin/configs/go-extensions-x-auth-id-alias.yaml bin/configs/go-multiple-allof-ref-with-discriminator.yaml bin/configs/go-oneof-anyof-required.yaml bin/configs/go-oneof-discriminator-lookup.yaml bin/configs/go-oneof-not-enum.yaml bin/configs/go-petstore-aws-signature.yaml bin/configs/go-petstore-generateMarshalJSON-false.yaml bin/configs/go-petstore-oas2.yaml bin/configs/go-petstore-withXml.yaml bin/configs/go-petstore.yaml bin/configs/go-regex-test.yaml "
+TESTS="Go*Test"
