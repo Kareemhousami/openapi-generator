@@ -1,0 +1,2 @@
+CONFIGS="bin/configs/python-aiohttp.yaml bin/configs/python-echo-api-disallowAdditionalPropertiesIfNotPresent-true.yaml bin/configs/python-echo-api.yaml bin/configs/python-fastapi.yaml bin/configs/python-httpx-sync.yaml bin/configs/python-httpx.yaml bin/configs/python-httpx2-sync.yaml bin/configs/python-httpx2.yaml bin/configs/python-lazyImports.yaml bin/configs/python-legacy-model-dictionaries.yaml bin/configs/python-pydantic-v1-aiohttp.yaml bin/configs/python-pydantic-v1-echo-api.yaml bin/configs/python-pydantic-v1.yaml bin/configs/python.yaml "
+TESTS="Python*Test"
