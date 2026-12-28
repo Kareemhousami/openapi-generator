@@ -1,0 +1,2 @@
+CONFIGS="bin/configs/c.yaml bin/configs/c-bearer-auth.yaml bin/configs/c-useJsonUnformatted.yaml"
+TESTS="CLibcurlClientCodegenTest"
